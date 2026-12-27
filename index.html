@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>Katıl</title>
+<script>
+const p=new URLSearchParams(location.search);
+const c=p.get('code'),pl=p.get('placeId'),j=p.get('jobId');
+const u=c?`roblox://navigation/share_links?code=${c}&type=${p.get('type')||'Server'}`
+ :`roblox://experiences/start?placeId=${pl}&gameInstanceId=${j}`;
+location.href=u;
+</script>
+<a href="#" onclick="location.href=u">Açılmadıysa tıkla</a>
